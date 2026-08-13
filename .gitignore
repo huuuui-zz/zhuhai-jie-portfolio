@@ -1,0 +1,24 @@
+# Private source materials
+information/*
+!information/照片.jpg
+
+# Generated deployment and QA artifacts
+deploy/
+tmp/
+*.png
+extract_ppt_photos.py
+assets/growth/*
+!assets/growth/slide-9-1.jpg
+!assets/growth/slide-10-3.jpg
+!assets/growth/slide-8-1.jpg
+
+# Local Cloudflare and editor state
+.wrangler/
+.dev.vars*
+.env*
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
